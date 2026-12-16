@@ -13,3 +13,11 @@ Computer Engineering senior at the University of Florida, graduating in May 2027
 | [Embedded systems labs](https://github.com/EvanWeinblatt/embedded-systems-labs) | Cortex-M4 RTOS implementation excerpts and a real-time audio application. |
 
 [LinkedIn](https://www.linkedin.com/in/evan-weinblatt-40a55b298/)
+
+## Original development dates
+
+- **FPGA Pong:** The first and final RTL revisions are dated April 12, 2026. [Original RTL history](https://github.com/EvanWeinblatt/fpga-pong/commits/codex/original-fpga-rtl-history/)
+- **Fairway Fusion:** The repository history begins October 29, 2026. [Original commit history](https://github.com/EvanWeinblatt/fairway-fusion/commits/fix/bench-ball-detection/)
+- **Neon Run:** Proposed November 2, 2026, with a final presentation and archived source dated December 7, 2026.
+- **Cadence SRAM:** Spectre verification results dated November 26, 2026, with the final report dated December 1, 2026.
+- **Embedded systems labs:** Fall 2026 coursework, with the audio source snapshot dated November 17, 2026.
