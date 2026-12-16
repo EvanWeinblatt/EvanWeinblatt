@@ -2,6 +2,8 @@
 
 I lead Fairway Fusion, an in-progress University of Florida Computer Engineering capstone. The prototype captures short chip shots with two global-shutter cameras. Final speed, launch angle, and spin accuracy still require comparison against a reference system.
 
+[Watch the hands-free chip demo and see the measured carry trial](https://github.com/EvanWeinblatt/fairway-fusion#prototype-demo).
+
 ## My contributions
 
 - Built the dual-IMX296 camera preview and recording bench on Raspberry Pi 5. OpenCV detection and display run independently of frame capture.
