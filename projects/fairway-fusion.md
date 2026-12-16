@@ -1,13 +1,16 @@
 # Fairway Fusion golf launch monitor
 
-I lead Fairway Fusion, my in-progress University of Florida Computer Engineering senior design project. The system is designed to estimate ball speed, launch angle, and spin using calibrated camera views and controlled optical timing.
+I lead Fairway Fusion, an in-progress University of Florida Computer Engineering capstone. The prototype captures short chip shots with two global-shutter cameras. Final speed, launch angle, and spin accuracy still require comparison against a reference system.
 
 ## My contributions
 
-- Built the dual-IMX296 camera preview and recording bench on Raspberry Pi 5. I kept acquisition independent of the OpenCV tracker so detection and display could run without blocking frame capture.
-- Implemented stationary ball acquisition, moving and airborne tracking, and optical tee-departure triggering. I used saved image sequences and per-camera sensor timestamps to diagnose missed detections and capture gaps.
-- Developed Pico 2 W timing and capture-reporting features, including PIO-controlled camera triggers and bounded strobe pulses.
+- Built the dual-IMX296 camera preview and recording bench on Raspberry Pi 5. OpenCV detection and display run independently of frame capture.
+- Implemented stationary ball acquisition, airborne tracking, and optical tee-departure triggering. Diagnosed missed detections and capture gaps using recorded sequences and per-camera timestamps.
+- Developed Pico 2 W PIO timing for camera triggers and bounded strobe pulses. I'm soldering and wiring the pulsed IR LED driver board for synchronized lighting and integrating a sound sensor for impact-triggered capture.
 
-The bench currently demonstrates real-image capture and ball tracking, including practice chips. Final speed, launch angle, and spin accuracy remain to be validated against a reference system.
+## Code and hardware
 
-[Source repository](https://github.com/EvanWeinblatt/fairway-fusion) · [Camera bench branch](https://github.com/EvanWeinblatt/fairway-fusion/tree/fix/bench-ball-detection)
+- [Camera bench source](https://github.com/EvanWeinblatt/fairway-fusion/blob/fix/bench-ball-detection/scripts/camera_bench.py)
+- [Pico trigger and strobe timing](https://github.com/EvanWeinblatt/fairway-fusion/blob/fix/bench-ball-detection/firmware/pico_usb/capture.pio)
+- [Camera assembly and bench demo guide](https://github.com/EvanWeinblatt/fairway-fusion/blob/fix/bench-ball-detection/docs/camera_first_demo.md)
+- [Full project repository](https://github.com/EvanWeinblatt/fairway-fusion)
